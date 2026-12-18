@@ -342,6 +342,9 @@ Possible future enhancements include:
 
 ## Author
 
+**Muhammad Hasan Raza** – Project Author  
+**Anum Imran** – Contributor
+
 **ALPHABYTE**
 
 A Java-based academic project demonstrating the implementation of undo and redo functionality using stacks and the Command Design Pattern.
